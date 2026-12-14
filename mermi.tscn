@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://de3vr55svl6rf"]
+
+[ext_resource type="Script" uid="uid://cneepjcbde2l7" path="res://mermi.gd" id="1_rsqrm"]
+
+[node name="Mermi" type="Node2D" unique_id=1881826936]
+script = ExtResource("1_rsqrm")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=488029667]
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 4.0
+offset_bottom = 4.0
+color = Color(0.5865264, 0.5865261, 5.7756904e-07, 1)

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cx1ci8rabc43p"]
+
+[ext_resource type="Script" uid="uid://bqlpm4g0aalkc" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://nk03ccvnjgkc" path="res://oyuncu.gd" id="1_ig7tw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b8056"]
+
+[node name="Node2D" type="Node2D" unique_id=416035099]
+script = ExtResource("1_0xm2m")
+
+[node name="Zemin" type="ColorRect" parent="." unique_id=1090669872]
+offset_left = 76.0
+offset_top = 44.0
+offset_right = 1076.0
+offset_bottom = 604.0
+color = Color(0.07450981, 0.5529412, 0.22352941, 1)
+
+[node name="Oyuncu" type="CharacterBody2D" parent="." unique_id=2136391247]
+position = Vector2(576, 324)
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="Oyuncu" unique_id=536206290]
+offset_right = 24.0
+offset_bottom = 24.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Oyuncu" unique_id=1505983542]
+scale = Vector2(24, 24)
+shape = SubResource("RectangleShape2D_b8056")

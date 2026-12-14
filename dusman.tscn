@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bfbvgue2k4yep"]
+
+[ext_resource type="Script" uid="uid://dsh44v1ml2r7m" path="res://dusman.gd" id="1_b2sa6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b8056"]
+
+[node name="Dusman" type="CharacterBody2D" unique_id=55609265]
+script = ExtResource("1_b2sa6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1597506396]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+color = Color(1, 0.16078432, 0.16078432, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284588075]
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_b8056")
